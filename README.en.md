@@ -3,7 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/dsh-approval-card.svg)](https://www.npmjs.com/package/dsh-approval-card)
 [![license](https://img.shields.io/npm/l/dsh-approval-card.svg)](https://github.com/Ystian2k/dsh-approval-card/blob/main/LICENSE)
 
-![Approvals from other sessions, on the right](https://raw.githubusercontent.com/Ystian2k/dsh-approval-card/main/docs/screenshot.png)
+![Approvals from other sessions, on the right](https://cdn.jsdelivr.net/npm/dsh-approval-card@latest/docs/screenshot.png)
 
 Surface pending **tool approvals, plan reviews and user questions from any session** as a card on
 the right side of the DSH web UI — and **answer them in place**, without switching back to the
@@ -181,7 +181,7 @@ With both switches off, the plugin has no side effects beyond rendering the card
 
 ## Tunable parameters (Settings → Approval card)
 
-![Settings panel](https://raw.githubusercontent.com/Ystian2k/dsh-approval-card/main/docs/settings.png)
+![Settings panel](https://cdn.jsdelivr.net/npm/dsh-approval-card@latest/docs/settings.png)
 
 Default values can't cover every screen size, so everything is adjustable:
 

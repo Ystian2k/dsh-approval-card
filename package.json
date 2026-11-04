@@ -1,6 +1,6 @@
 {
   "name": "dsh-approval-card",
-  "version": "0.1.1",
+  "version": "0.1.3",
   "description": "Approve tool requests from any session in place, without switching back to its conversation.",
   "type": "module",
   "main": "./index.js",
@@ -25,7 +25,8 @@
     "README.md",
     "README.en.md",
     "NOTES.md",
-    "LICENSE"
+    "LICENSE",
+    "docs"
   ],
   "dsh": {
     "bundle": {

@@ -3,7 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/dsh-approval-card.svg)](https://www.npmjs.com/package/dsh-approval-card)
 [![license](https://img.shields.io/npm/l/dsh-approval-card.svg)](https://github.com/Ystian2k/dsh-approval-card/blob/main/LICENSE)
 
-![在右侧处理其他会话的审批](https://raw.githubusercontent.com/Ystian2k/dsh-approval-card/main/docs/screenshot.png)
+![在右侧处理其他会话的审批](https://cdn.jsdelivr.net/npm/dsh-approval-card@latest/docs/screenshot.png)
 
 Surface pending **tool approvals, plan reviews and user questions from any session** as a card on the right side of the DSH web UI — and **answer them in place**, without switching back to the session that asked.
 
@@ -165,7 +165,7 @@ client.js             # 客户端：注册 shell.overlay 卡片的 React 组件
 
 ## 可调参数（设置 → 审批浮层）
 
-![设置面板](https://raw.githubusercontent.com/Ystian2k/dsh-approval-card/main/docs/settings.png)
+![设置面板](https://cdn.jsdelivr.net/npm/dsh-approval-card@latest/docs/settings.png)
 
 不同屏幕尺寸下默认值兜不住，所以都做成可调的：
 
