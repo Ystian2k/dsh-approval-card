@@ -11,6 +11,8 @@ Unlike reminder-only plugins, the buttons here actually answer the request: they
 - Five color themes, seven tunable parameters, named presets, usage stats
 - MIT
 
+English documentation: [README.en.md](README.en.md)
+
 ---
 
 在**当前对话**里就能处理**其他对话**排队中的审批，不用切回去点卡片。
