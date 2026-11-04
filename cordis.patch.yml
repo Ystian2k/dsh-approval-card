@@ -1,0 +1,6 @@
+# dsh-approval-card bundle patch
+# id 必须等于 client.js 里 __ModuleLoader__.load({ id }) 的值，否则客户端会报
+# "loaded without registering ..."。name 必须是实际包名（cordis 按 name import）。
+- insert:
+    - id: dsh-approval-card
+      name: dsh-approval-card
