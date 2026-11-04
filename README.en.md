@@ -17,7 +17,7 @@ Unlike reminder-only plugins, the buttons here actually answer the request: they
 `approval/request` listener, so if it fails to load, throws, or its overlay is torn down by an SPA
 route change, the built-in approval card keeps working. Approvals can never be stranded.
 
-- Compatible with `@deepseek-ai/dsh-desktop` `0.2.1-rc.5` (`>=0.2.1-rc.5 <0.3.0`)
+- Compatible with `@deepseek-ai/dsh-desktop` `>=0.2.1-rc.3 <0.3.0` — verified on `0.2.1-rc.5`, earlier `0.2.1-rc.*` declared but untested
 - Client-side only — the host half (`index.js`) is intentionally near-empty
 - Five color themes, seven tunable parameters, named presets, usage stats
 - MIT
@@ -102,8 +102,9 @@ show only the most recent one. Multiple *sessions* can show multiple cards simul
 ## Scope
 
 - Only tested on **Windows + `@deepseek-ai/dsh-desktop 0.2.1-rc.5`**. `peerDependencies` declares
-  `>=0.2.1-rc.5 <0.3.0`; on other versions check that the official API is unchanged (the two things
-  this plugin depends on are `uiSession.sessionStatus` and the `shell.overlay` slot).
+  `>=0.2.1-rc.3 <0.3.0`; `rc.3` / `rc.4` are untested — if the card does not appear, the built-in
+  approval UI still works (the plugin does not take over the waterfall). For a wider version gap,
+  check that the official API is unchanged (`uiSession.sessionStatus` and the `shell.overlay` slot).
 - This is a browser-side plugin: **if the DSH window is minimized there is no visible card**
   (approvals are not lost — they are still there when you restore the window).
 - Same-session concurrency shows only the latest item (see above).

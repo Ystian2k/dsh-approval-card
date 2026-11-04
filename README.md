@@ -11,7 +11,7 @@ Unlike reminder-only plugins, the buttons here actually answer the request: they
 
 **Design note — it does not hijack the approval waterfall.** The plugin only *reads* `uiSession.sessionStatus` and calls the official `answer()`. It never registers its own `approval/request` listener, so if it fails to load, throws, or its overlay is torn down by an SPA route change, the built-in approval card keeps working. Approvals can never be stranded.
 
-- Compatible with `@deepseek-ai/dsh-desktop` `0.2.1-rc.5` (`>=0.2.1-rc.5 <0.3.0`)
+- Compatible with `@deepseek-ai/dsh-desktop` `>=0.2.1-rc.3 <0.3.0` — verified on `0.2.1-rc.5`, earlier `0.2.1-rc.*` declared but untested
 - Client-side only — the host half (`index.js`) is intentionally near-empty
 - Five color themes, seven tunable parameters, named presets, usage stats
 - MIT
@@ -90,8 +90,9 @@ flex-direction: column; gap: 8px; max-height: 80vh; overflow-y: auto
 
 ## 适用范围
 
-- 只在 **Windows + `@deepseek-ai/dsh-desktop 0.2.1-rc.5`** 上实测过；`peerDependencies` 写的是
-  `>=0.2.1-rc.5 <0.3.0`，版本对不上时请先确认官方 API 没变（关键依赖是
+- 只在 **Windows + `@deepseek-ai/dsh-desktop 0.2.1-rc.5`** 上实测过；`peerDependencies` 声明的是
+  `>=0.2.1-rc.3 <0.3.0`，`rc.3` / `rc.4` 未经测试——如果看不到卡片，官方审批卡仍照常工作
+  （插件不接管 waterfall）。版本跨度更大时请先确认官方 API 没变（关键依赖是
   `uiSession.sessionStatus` 与 `shell.overlay` 槽位）。
 - 浏览器侧插件，**DSH 窗口最小化时看不到卡片**（审批不会丢，恢复窗口后仍在）。
 - 同会话并发只显示最新一笔（见上）。
