@@ -1,6 +1,6 @@
 {
   "name": "dsh-approval-card",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Approve tool requests from any session in place, without switching back to its conversation.",
   "type": "module",
   "main": "./index.js",
